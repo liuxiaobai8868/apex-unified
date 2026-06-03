@@ -1,0 +1,14 @@
+# secrets / env
+.env
+.env.local
+*.key
+
+# editor / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# local claude state
+.claude/logs/
+*.jsonl
